@@ -1,0 +1,5 @@
+kafka-python==2.0.2
+faker==24.9.0
+pydantic==2.7.1
+pyspark==3.5.1
+psycopg2-binary==2.9.9
